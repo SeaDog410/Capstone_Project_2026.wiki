@@ -8,7 +8,7 @@
 
 ### Who We Talked To
 
-Our discovery effort targeted the three primary user segments that would interact with **The Nest** on a daily basis: **certified athletic trainers (ATs)**, **team coaches**, and **student-athletes** at the collegiate. Participants were recruited through personal connections at UIW and social referrals from initial interviewees.
+Our discovery effort targeted the three primary user segments that would interact with **The Nest** on a daily basis: **certified athletic trainers (ATs)**, **team coaches**, and **student-athletes** at the collegiate level. Participants were recruited through personal connections at UIW and social referrals from initial interviewees.
 
 All told, we conducted **15 structured interviews**, sessions ranged from 20–45 minutes. All were held in person during open athletic-training-room hours, which gave us the added benefit of observing real workflows mid-session.
 ### What We Heard
