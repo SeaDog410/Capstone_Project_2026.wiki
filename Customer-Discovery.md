@@ -8,13 +8,12 @@
 
 ### Who We Talked To
 
-Our discovery effort targeted the three primary user segments that would interact with **The Nest** on a daily basis: **certified athletic trainers (ATs)**, **team coaches**, and **student-athletes** at the collegiate and high school levels. We also spoke with **athletic department administrators** to understand procurement constraints and compliance expectations. Participants were recruited through personal connections at local universities and high schools, athletic training programs, and social referrals from initial interviewees.
+Our discovery effort targeted the three primary user segments that would interact with **The Nest** on a daily basis: **certified athletic trainers (ATs)**, **team coaches**, and **student-athletes** at the collegiate. Participants were recruited through personal connections at UIW and social referrals from initial interviewees.
 
-All told, we conducted **15 structured interviews** between January and April 2026. Sessions ranged from 20–45 minutes. The majority were held in person during open athletic-training-room hours, which gave us the added benefit of observing real workflows mid-session. Four interviews were held over Zoom for participants who were off-campus, and two were supplemented with a short follow-up survey to clarify ambiguous answers.
-
+All told, we conducted **15 structured interviews**, sessions ranged from 20–45 minutes. All were held in person during open athletic-training-room hours, which gave us the added benefit of observing real workflows mid-session.
 ### What We Heard
 
-The most consistently surfaced pain point across trainer interviews was **documentation latency** — the gap between when an incident occurs on the sideline and when a formal SOAP note is actually entered into the system, often hours later, back at a desk. Trainers described their current solutions (paper forms, shared Google Sheets, legacy EMR software) as slow, error-prone, and not designed for a fast-paced athletic training environment. Coaches uniformly expressed frustration at not knowing whether an athlete was cleared to practice without having to interrupt the trainer directly — a privacy-sensitive workflow that created friction for both parties. Athletes, by contrast, were largely passive in their current systems and expressed desire for more transparency into their own rehab progress and exercise plans.
+The most consistently surfaced pain point across trainer interviews was **documentation latency** — the gap between when an incident occurs on the sideline and when a formal SOAP note is actually entered into the system, often hours later, back at a desk. Trainers described their current solutions (paper forms, shared Google Sheets, legacy EMR software) as slow, error-prone, and not designed for a fast-paced athletic training environment. Coaches uniformly expressed frustration at not knowing whether an athlete was cleared to practice without having to interrupt the trainer directly — a privacy-sensitive workflow that created friction for both parties. Athletes, by contrast, were largely passive in their current systems.
 
 ---
 
