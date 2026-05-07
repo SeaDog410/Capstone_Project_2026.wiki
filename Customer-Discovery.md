@@ -21,7 +21,7 @@ The most consistently surfaced pain point across trainer interviews was **docume
 
 Each row below represents one interview session. The **User Story** column captures the "As a … I want … so that …" statement that emerged directly from that conversation and drove the corresponding GitHub Issue.
 
-| # | Interviewee Role | Institution Type | Date | Hypothesis Tested | Key Finding | User Story | Linked Issue |
+| # | Interviewee | Institution | Date | Hypothesis Tested | Key Finding | User Story | Linked Issue |
 |---|---|---|---|---|---|---|---|
 | 1 | Head Athletic Trainer | D-I University | Jan 14, 2026 | Trainers need a faster way to log SOAP notes at the point of care | Trainer spent 30+ min/day re-entering paper notes into a desktop EMR after practice — "by the time I'm done charting, I've already forgotten half the details" | **As a trainer, I want to log SOAP notes digitally with a voice recorder so that I can capture accurate encounter details immediately at the point of care, not hours later at a desk.** | [Issue #3 — SOAP Notes + Voice Transcription](https://github.com/SeaDog410/Capstone_Project_2026/issues/3) |
 | 2 | Head Football Coach | D-I University | Jan 17, 2026 | Coaches want a push notification when an athlete's clearance status changes | Coach said real-time alerts during games would be more disruptive than helpful — "I just want a board I can glance at before practice" | **As a coach, I want a persistent Red/Yellow/Green clearance status board I can check before practice, so that I know who is available without interrupting the trainer or waiting on a notification.** | [Issue #2 — Athlete + Clearance + Coach Roster](https://github.com/SeaDog410/Capstone_Project_2026/issues/2) |
