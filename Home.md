@@ -25,7 +25,8 @@ The system enforces role-based access control so that **Trainers** have full med
 ## Table of Contents
 
 1. [Home](Home) ← *you are here*
-2. [Customer Discovery & Validation](Mission)
+2. [Mission & Overview](Mission)
+3. [Customer Discovery & Validation](Customer-Discovery)
 3. [Product & Market](PRD_Sprint2)
 4. [Technical Documentation & Design](DESIGN)
 5. [Project Management](NewFunctions)
@@ -40,6 +41,7 @@ This page — project overview, mission statement, quick links, and navigation.
 
 ### 2. Customer Discovery & Validation
 - **[Mission & Overview](Mission)** — Problem framing, target users, three core pillars (Secure Documentation, Proactive Prevention, Holistic Recovery), and strategic compliance objectives.
+- **[Customer Discovery & Validation](Customer-Discovery)** — Interview process summary, embedded Airtable interview log (15 records), initial and final Business Model Canvas, and analysis/pivot narrative.
 
 ### 3. Product & Market
 - **[Sprint 2 PRD](PRD_Sprint2)** — Full product requirements document for Sprint 2, including user stories, acceptance criteria, and feature scope.
