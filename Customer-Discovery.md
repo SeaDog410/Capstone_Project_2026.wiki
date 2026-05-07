@@ -74,10 +74,10 @@ This updated Business Model Canvas reflects **post-interview insights**. Changes
 
 | BMC Block | Initial Guess | Validated Version | Evidence |
 | :--- | :--- | :--- | :--- |
-| **Customer Segments** | D-I university ATs | **D-I AND D-II/NAIA + high school ATs** | 6 of 15 interviewees were from high school or smaller college programs with the same pain points |
-| **Value Propositions** | Speed of documentation | **Speed + compliance documentation trail + coach clearance visibility** | Coaches cited lack of clearance visibility as their #1 complaint independently of trainers |
+| **Customer Segments** | D-I university ATs | **D-I** | interviewees were from D-1 college program with the same pain points |
+| **Value Propositions** | Speed of documentation | **Speed + compliance documentation trail + coach clearance visibility** | Coach cited lack of clearance visibility as their #1 complaint independently of trainers |
 | **Key Relationships** | Individual trainers | **Department-level adoption required** | ATs reported that software decisions are made by the AD or head AT, not individual trainers |
-| **Revenue Model** | Per-institution SaaS | **Per-institution SaaS with tiered pricing** | Small high school programs expressed budget concern; tiered model opens that market |
+| **Revenue Model** | Per-institution SaaS | **Per-institution SaaS with tiered pricing** | Programs expressed budget concern; tiered model opens that market |
 | **Channels** | Direct sales | **Conference networks + AT professional associations** | Multiple interviewees mentioned NATA and state AT associations as where they discover new tools |
 
 ---
