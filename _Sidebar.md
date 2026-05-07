@@ -1,11 +1,18 @@
 # The Nest Wiki
 
-### General
+### 🏠 Home
+- [Home](Home)
+
+### 📣 Customer Discovery & Validation
 - [Mission & Overview](Mission)
+
+### 📦 Product & Market
+- [Sprint 2 PRD](PRD_Sprint2)
+
+### 🛠 Technical Docs & Design
 - [System Architecture](DESIGN)
 - [Developer Guide](RUNNING)
 
-### Sprints & Features
-- [Sprint 2 Requirements](PRD_Sprint2)
+### 📊 Project Management
 - [Feature Specs 1](NewFunctions)
 - [Feature Specs 2](NewFunctions_2)
