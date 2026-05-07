@@ -9,7 +9,7 @@
 
 ### 📦 Product & Market
 - [Product & Market](Product-and-Market)
-- [Sprint 2 PRD](PRD_Sprint2)
+
 
 ### 🛠 Technical Docs & Design
 - [Technical Documentation](Technical-Documentation)
