@@ -21,7 +21,6 @@ Athletic Trainers (ATs) are the guardians of their student-athletes. **The Nest*
 
 #### III. Holistic Recovery (The Growth)
 * **Engagement:** Empowering athletes with mobile-accessible Home Exercise Programs (HEP).
-* **Communication:** Creating a professional boundary for trainers through secure, in-app messaging.
 
 ### 3. Strategic Objectives
 * **Compliance:** Total adherence to HIPAA and FERPA standards.
