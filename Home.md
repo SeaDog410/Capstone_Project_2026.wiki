@@ -27,10 +27,10 @@ The system enforces role-based access control so that **Trainers** have full med
 1. [Home](Home) ← *you are here*
 2. [Mission & Overview](Mission)
 3. [Customer Discovery & Validation](Customer-Discovery)
-3. [Product & Market](PRD_Sprint2)
-4. [Technical Documentation & Design](DESIGN)
+4. [Product & Market](Product-and-Market)
+4. [Technical Documentation & Design](Technical-Documentation)
 5. [Project Management](NewFunctions)
-6. [Future Work](NewFunctions_2)
+6. [Future Work](Future-Work)
 
 ---
 
@@ -44,10 +44,12 @@ This page — project overview, mission statement, quick links, and navigation.
 - **[Customer Discovery & Validation](Customer-Discovery)** — Interview process summary, embedded Airtable interview log (15 records), initial and final Business Model Canvas, and analysis/pivot narrative.
 
 ### 3. Product & Market
+- **[Product & Market](Product-and-Market)** — Validated value proposition, beachhead market definition, and interview-grounded pain points.
 - **[Sprint 2 PRD](PRD_Sprint2)** — Full product requirements document for Sprint 2, including user stories, acceptance criteria, and feature scope.
 
 ### 4. Technical Documentation & Design
-- **[System Architecture & Design](DESIGN)** — Architecture diagrams, data models, API surface, authentication flow, and database schema.
+- **[Technical Documentation](Technical-Documentation)** — Getting started guide, tech stack rationale, all 8 system diagrams, and implementation details for database, auth, and frontend.
+- **[System Architecture & Design](DESIGN)** — UI design system: color palette, typography, component specs, and elevation tokens.
 - **[Running Locally](RUNNING)** — Developer setup guide: prerequisites, environment variables, and local dev server instructions.
 
 ### 5. Project Management
@@ -55,7 +57,7 @@ This page — project overview, mission statement, quick links, and navigation.
 - **[Feature Specs — Set 2](NewFunctions_2)** — Detailed functional specifications for the second batch of features.
 
 ### 6. Future Work
-See [Feature Specs — Set 2](NewFunctions_2) for the roadmap of planned enhancements including offline-first mobile support, voice-to-SOAP integration, QR inventory scanning, and athlete HEP mobile delivery.
+- **[Future Work](Future-Work)** — Conclusion summary, near-term V2 roadmap (Coach Interface, Athlete Interface, SOAP editing, Appointment Scheduling), long-term V3+ vision (mobile app, AWS Transcribe Medical, predictive analytics), and known limitations of the current version.
 
 ---
 

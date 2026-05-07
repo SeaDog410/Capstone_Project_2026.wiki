@@ -8,12 +8,18 @@
 - [Customer Discovery & Validation](Customer-Discovery)
 
 ### 📦 Product & Market
+- [Product & Market](Product-and-Market)
 - [Sprint 2 PRD](PRD_Sprint2)
 
 ### 🛠 Technical Docs & Design
+- [Technical Documentation](Technical-Documentation)
 - [System Architecture](DESIGN)
+- [Technical Diagrams](Technical-Diagrams)
+- [User Flow & Swimlane](User-Flow-Swimlane)
 - [Developer Guide](RUNNING)
 
 ### 📊 Project Management
-- [Feature Specs 1](NewFunctions)
-- [Feature Specs 2](NewFunctions_2)
+- [Project Management](Project-Management)
+
+### 🔭 Future Work
+- [Future Work](Future-Work)
