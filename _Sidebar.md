@@ -13,10 +13,8 @@
 
 ### 🛠 Technical Docs & Design
 - [Technical Documentation](Technical-Documentation)
-- [System Architecture](DESIGN)
 - [Technical Diagrams](Technical-Diagrams)
 - [User Flow & Swimlane](User-Flow-Swimlane)
-- [Developer Guide](RUNNING)
 
 ### 📊 Project Management
 - [Project Management](Project-Management)
