@@ -75,8 +75,8 @@ This page — project overview, mission statement, quick links, and navigation.
 
 | Team Member | Total Story Points Completed | Contribution % |
 | :--- | :--- | :--- |
-| Kamron Loera | [TOTAL] | 100.0% |
-| **Team Total** | **[TOTAL]** | **100.0%** |
+| Kamron Loera | 68 | 100.0% |
+| **Team Total** | **68** | **100.0%** |
 
 ---
 
