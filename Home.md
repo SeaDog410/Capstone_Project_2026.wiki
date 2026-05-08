@@ -45,7 +45,6 @@ This page — project overview, mission statement, quick links, and navigation.
 
 ### 3. Product & Market
 - **[Product & Market](Product-and-Market)** — Validated value proposition, beachhead market definition, and interview-grounded pain points.
-- **[Sprint 2 PRD](PRD_Sprint2)** — Full product requirements document for Sprint 2, including user stories, acceptance criteria, and feature scope.
 
 ### 4. Technical Documentation & Design
 - **[Technical Documentation](Technical-Documentation)** — Getting started guide, tech stack rationale, all 8 system diagrams, and implementation details for database, auth, and frontend.
