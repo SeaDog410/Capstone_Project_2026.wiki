@@ -40,7 +40,7 @@ Each issue carries a **Story Point** estimate (1, 2, or 3) that reflects relativ
 | 11 | Weekly Planner Widget | 3 | ✅ Done |
 | 12 | Injury Hotspots Chart & Stat Cards | 3 | ✅ Done |
 | 13 | Dashboard Layout Polish | 2 | ✅ Done |
-| 14 | Schema Foundation — Sprint 2 | 5 | ✅ Done |
+| 14 | Schema Foundation | 5 | ✅ Done |
 | 15 | Athlete Profile Modal — View & Edit | 3 | ✅ Done |
 | 16 | SOAP Note Editing | 3 | ✅ Done |
 | 17 | Two-Tier SOAP Note Dropdown | 2 | ✅ Done |
