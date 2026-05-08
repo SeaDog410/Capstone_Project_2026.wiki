@@ -52,8 +52,7 @@ This page — project overview, mission statement, quick links, and navigation.
 - **[Running Locally](RUNNING)** — Developer setup guide: prerequisites, environment variables, and local dev server instructions.
 
 ### 5. Project Management
-- **[Feature Specs — Set 1](NewFunctions)** — Detailed functional specifications for the first batch of implemented features.
-- **[Feature Specs — Set 2](NewFunctions_2)** — Detailed functional specifications for the second batch of features.
+- [Project Management](Project-Management)
 
 ### 6. Future Work
 - **[Future Work](Future-Work)** — Conclusion summary, near-term V2 roadmap (Coach Interface, Athlete Interface, SOAP editing, Appointment Scheduling), long-term V3+ vision (mobile app, AWS Transcribe Medical, predictive analytics), and known limitations of the current version.
