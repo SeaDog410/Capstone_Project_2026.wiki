@@ -52,7 +52,7 @@ This page — project overview, mission statement, quick links, and navigation.
 - **[User Flow & Swimlane](User-Flow-Swimlane)** — Customer-facing diagrams illustrating trainer navigation flows and multi-role system interactions.
 
 ### 5. Project Management
-- **[Project Management](Project-Management)** —
+- **[Project Management](Project-Management)** — Details on the GitHub Project Kanban board, User Stories, Story Points, and Individual Contribution tracking.
 
 ### 6. Future Work
 - **[Future Work](Future-Work)** — Conclusion summary, near-term V2 roadmap (Coach Interface, Athlete Interface, SOAP editing, Appointment Scheduling), long-term V3+ vision (mobile app, AWS Transcribe Medical, predictive analytics), and known limitations of the current version.
