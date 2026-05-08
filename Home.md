@@ -71,4 +71,13 @@ This page — project overview, mission statement, quick links, and navigation.
 
 ---
 
+## Team Contributions
+
+| Team Member | Total Story Points Completed | Contribution % |
+| :--- | :--- | :--- |
+| Kamron Loera | [TOTAL] | 100.0% |
+| **Team Total** | **[TOTAL]** | **100.0%** |
+
+---
+
 *CIS 4390 Capstone Project — Spring 2026 | Kamron Loera*
