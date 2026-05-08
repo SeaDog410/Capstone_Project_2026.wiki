@@ -48,8 +48,8 @@ This page — project overview, mission statement, quick links, and navigation.
 
 ### 4. Technical Documentation & Design
 - **[Technical Documentation](Technical-Documentation)** — Getting started guide, tech stack rationale, all 8 system diagrams, and implementation details for database, auth, and frontend.
-- **[Technical Diagrams](Technical-Diagrams)** —
-- **[User Flow & Swimlane](User-Flow-Swimlane)** —
+- **[Technical Diagrams](Technical-Diagrams)** — Engineering diagrams mapping the system at increasing levels of detail (Architecture, DFD, ERD, Sequence).
+- **[User Flow & Swimlane](User-Flow-Swimlane)** — Customer-facing diagrams illustrating trainer navigation flows and multi-role system interactions.
 
 ### 5. Project Management
 - **[Project Management](Project-Management)** —
