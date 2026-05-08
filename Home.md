@@ -48,6 +48,8 @@ This page — project overview, mission statement, quick links, and navigation.
 
 ### 4. Technical Documentation & Design
 - **[Technical Documentation](Technical-Documentation)** — Getting started guide, tech stack rationale, all 8 system diagrams, and implementation details for database, auth, and frontend.
+- [Technical Diagrams](Technical-Diagrams)
+- [User Flow & Swimlane](User-Flow-Swimlane)
 
 ### 5. Project Management
 - [Project Management](Project-Management)
