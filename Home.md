@@ -48,11 +48,11 @@ This page — project overview, mission statement, quick links, and navigation.
 
 ### 4. Technical Documentation & Design
 - **[Technical Documentation](Technical-Documentation)** — Getting started guide, tech stack rationale, all 8 system diagrams, and implementation details for database, auth, and frontend.
-- **[Technical Diagrams](Technical-Diagrams)
-- **[User Flow & Swimlane](User-Flow-Swimlane)
+- **[Technical Diagrams](Technical-Diagrams)** -
+- **[User Flow & Swimlane](User-Flow-Swimlane)** -
 
 ### 5. Project Management
-- **[Project Management](Project-Management)
+- **[Project Management](Project-Management)** -
 
 ### 6. Future Work
 - **[Future Work](Future-Work)** — Conclusion summary, near-term V2 roadmap (Coach Interface, Athlete Interface, SOAP editing, Appointment Scheduling), long-term V3+ vision (mobile app, AWS Transcribe Medical, predictive analytics), and known limitations of the current version.
