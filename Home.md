@@ -48,8 +48,6 @@ This page — project overview, mission statement, quick links, and navigation.
 
 ### 4. Technical Documentation & Design
 - **[Technical Documentation](Technical-Documentation)** — Getting started guide, tech stack rationale, all 8 system diagrams, and implementation details for database, auth, and frontend.
-- **[System Architecture & Design](DESIGN)** — UI design system: color palette, typography, component specs, and elevation tokens.
-- **[Running Locally](RUNNING)** — Developer setup guide: prerequisites, environment variables, and local dev server instructions.
 
 ### 5. Project Management
 - [Project Management](Project-Management)
