@@ -21,7 +21,7 @@ All Issues in this project are written as **User Stories** following the format:
 
 > *As a [role], I want [capability], so that [benefit].*
 
-Each issue carries a **Story Point** estimate (1, 2, or 3) that reflects relative effort. Points are assigned before work begins and used to measure individual contribution.
+Each issue carries a **Story Point** estimate that reflects relative effort. Points are assigned before work begins and used to measure individual contribution.
 
 ## Story Points Summary
 
